@@ -2,5 +2,7 @@
 ### name:sneha D Mahindrakar
 ### place:Indi, vijayapur
 ### Hobbies:playing carrom. 
-|B E 1st year|KLE Technological university belgaum|
- [Screenshot_2022-12-12-12-58-46-090_com miui gallery](https://user-images.githubusercontent.com/120249150/206985767-64035d9b-44bb-4e43-9420-41be8b5c0532.jpg
+### BE 1st year at kle Technological university belgaum
+ 
+![IMG_20221212_222520](https://user-images.githubusercontent.com/120249150/207106127-f5fd45fb-315b-4b8d-8847-8c8d86918e51.jpg)
+
